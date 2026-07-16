@@ -1,0 +1,7 @@
+Python 3.11.2 (main, Feb 12 2023, 11:27:16) 
+[GCC 11.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> from EmotionDetection.emotion_detection import emotion_detector
+>>> emotion_detector("I am glad this happened")
+'{"emotionPredictions":[{"emotion":{"anger":0.013,"disgust":0.002,"fear":0.004,"joy":0.958,"sadness":0.023},"target":"","emotionMentions":[]}],"producerId":{"name":"Emotion Workflow","version":"0.0.1"}}'
+>>> 
